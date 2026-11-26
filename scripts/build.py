@@ -110,7 +110,7 @@ def readme() -> str:
     extra = cell(*EXTRA, str(EXTRA_WIDTH))
     return f'''<img src="./header.svg" alt="Michele Copelli, software engineer. A Gosper glider gun fires gliders across the header." width="100%">
 
-Software engineer with more than ten years on .NET backends, Angular and React web apps and Flutter and React Native mobile apps. I now develop with AI coding agents inside a process I built for them: an independent agent checks each analysis, every review finding is verified before it is fixed, and changes are tested on emulators and in the browser.
+Software engineer, more than ten years in. I like small tools that do one job well and products that stay calm for the people using them. I work with AI coding agents, inside a workflow I keep refining.
 
 <table>
 {rows}
@@ -122,7 +122,7 @@ Software engineer with more than ten years on .NET backends, Angular and React w
 </table>
 </div>
 
-<sub>Client work stays private. More on <a href="https://michelecopelli.it/en/">michelecopelli.it</a> · <a href="https://www.linkedin.com/in/michele-copelli/">LinkedIn</a></sub>
+<sub>Client work stays private. More on <a href="https://www.michelecopelli.it/">michelecopelli.it</a> · <a href="https://www.linkedin.com/in/michele-copelli/">LinkedIn</a></sub>
 '''
 
 
