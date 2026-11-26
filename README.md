@@ -9,7 +9,7 @@ Software engineer with more than ten years on .NET backends, Angular and React w
 
 <div align="center">
 <table>
-<tr><td width="388" valign="top"><a href="https://github.com/copellim/droplet-game"><b>droplet-game</b></a><br>A calm educational game that follows a water droplet through the water cycle.<br><sub><code>Phaser 3 · TypeScript</code> · <a href="https://goccia.michelecopelli.it">play online</a></sub></td></tr>
+<tr><td width="423" valign="top"><a href="https://github.com/copellim/droplet-game"><b>droplet-game</b></a><br>A calm educational game that follows a water droplet through the water cycle.<br><sub><code>Phaser 3 · TypeScript</code> · <a href="https://goccia.michelecopelli.it">play online</a></sub></td></tr>
 </table>
 </div>
 

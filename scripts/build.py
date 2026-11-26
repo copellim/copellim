@@ -36,10 +36,11 @@ PROJECTS = [
     ("sillabe", "An Italian reading game for children learning their letters: no scores, no penalties, help that fades as confidence grows.", "Next.js · TypeScript", "https://sillabe.michelecopelli.it"),
 ]
 # The fifth card sits alone and centred under the grid. GitHub drops style attributes but
-# keeps width on a cell; 388 px plus the cell padding matches a grid card at the README's
-# usual width, and on a phone the card simply takes the whole row.
+# keeps width on a cell. GitHub sizes cells as border-box, and on the desktop profile page
+# (1280 px and wider) a grid card is 423 px; on narrower screens the grid shrinks and this
+# card stays a little wider, and on a phone it takes the whole row.
 EXTRA = ("droplet-game", "A calm educational game that follows a water droplet through the water cycle.", "Phaser 3 · TypeScript", "https://goccia.michelecopelli.it")
-EXTRA_WIDTH = 388
+EXTRA_WIDTH = 423
 
 
 def step(alive: set[tuple[int, int]]) -> set[tuple[int, int]]:
